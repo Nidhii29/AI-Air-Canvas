@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.task
+*.tflite
+.env
+.DS_Store
+._*
+*copy*
+air_canvas_captures/
